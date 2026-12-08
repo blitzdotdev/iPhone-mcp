@@ -1,3 +1,5 @@
+> **Deprecated (2026-12-08).** No longer maintained; this repository is archived. Blitz for Mac lives on at blitz-mac.com.
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/blitzdotdev/iPhone-mcp/refs/heads/master/BlitzBlue.png" width="100" />
   <br /><br />
